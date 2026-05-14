@@ -1,0 +1,20 @@
+httpd.conf
+
+8080 ၃ နေရာမှာ port no ပြောင်းရုံပဲ
+
+DocumentRoot "C:\Projects\Php Project\High Rise Student Information System" <- project နေရာ
+<Directory "C:\Projects\Php Project\High Rise Student Information System"> <- project နေရာ
+
+DocumentRoot "C:\Projects\JobSeeker" <- project နေရာ
+<Directory "C:\Projects\JobSeeker"> <- project နေရာ
+
+run 
+http://localhost:8081/index.php
+
+
+.jsp -> .php
+href
+action
+
+company_home and CompanyUserName ဖြစ်ရပါမယ်
+JobSeeker ဆိုပြီး အကုန်လိုက်ပူးပါ
